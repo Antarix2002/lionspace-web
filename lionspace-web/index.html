@@ -1,0 +1,1115 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1c36">
+    <meta name="description" content="LionSpace technology services and assessment operations for organisations.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="LionSpace — Assessment and IT, delivered together">
+    <meta property="og:description" content="Exam conduction, digital assessment and IT infrastructure services for public, education and business programmes.">
+    <meta property="og:image" content="media/hero/hero-examination-centre.webp">
+    <link rel="icon" type="image/png" sizes="256x256" href="/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="service-details-modal.css" rel="stylesheet">
+    <title>LionSpace | Technology and Assessment Services</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'Roboto', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              ion: {
+                navy: '#0b1c36',
+                slate: '#0f172a',
+                blue: '#0066cc',
+                blueDark: '#004ea2',
+                cyan: '#00a8e8',
+                surface: '#f4f7fb',
+                border: '#e2e8f0',
+              }
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      /* Custom subtle animations and scrollbar hiding for carousels */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      /* TCS iON-style Hero Progress Animation */
+      @keyframes heroProgress {
+        from { width: 0%; }
+        to { width: 100%; }
+      }
+      .hero-progress-active {
+        animation: heroProgress 6s linear forwards;
+      }
+      .hero-progress-paused {
+        animation-play-state: paused;
+      }
+
+      /* Smooth fade for hero slides */
+      .hero-slide {
+        transition: opacity 0.65s ease, visibility 0.65s ease;
+      }
+
+      /* Slider se blue overlay hatao */
+      .hero-slide > .bg-gradient-to-r {
+        display: none;
+      }
+
+      /* Bottom tabs bar transparent */
+      #top > div.bottom-0 {
+        background: transparent;
+        backdrop-filter: none;
+        border: 0;
+      }
+
+      /* Overlay ke bina text readable rahe */
+      .hero-slide h1,
+      .hero-slide h2,
+      .hero-slide p,
+      .hero-slide span,
+      #hero-tabs span {
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+      }
+
+      /* Project slider ka scrollbar hatao */
+      #experience .project-track {
+        scrollbar-width: none !important;
+      }
+      #experience .project-track::-webkit-scrollbar {
+        display: none !important;
+      }
+
+      /* Cards content ke hisaab se lambe hon, kuch na kate */
+      #experience .project-track > article {
+        aspect-ratio: auto !important;
+        height: auto !important;
+      }
+      #experience .project-track > article > img {
+        height: 200px !important;
+        flex: 0 0 200px !important;
+      }
+      #experience .project-track > article > div {
+        flex: 1 0 auto !important;
+        overflow: visible !important;
+      }
+      #experience .project-track > article ul {
+        max-height: none !important;
+        overflow: visible !important;
+      }
+      #experience .project-track > article p {
+        display: block !important;
+        overflow: visible !important;
+      }
+
+    </style>
+  
+<link href="/site-pages.css" rel="stylesheet">
+</head><body class="bg-white text-slate-800 antialiased selection:bg-ion-blue selection:text-white"><a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-lg focus:bg-ion-blue focus:px-4 focus:py-2 focus:text-white focus:shadow-lg">Skip to content</a><header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md"><div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+<a href="/" class="flex items-center" aria-label="LionSpace home"><img src="/media/company-logo.png" width="230" height="58" alt="LionSpace Global Tech" class="h-10 w-auto object-contain sm:h-11"></a>
+<nav class="hidden items-center gap-1 lg:flex xl:gap-2" aria-label="Main navigation"><div class="service-menu-group" data-services-menu><button type="button" class="service-menu-trigger rounded-lg px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100 hover:text-ion-blue" data-services-toggle aria-haspopup="true" aria-expanded="false" aria-controls="desktop-services-menu">Services <span class="service-menu-chevron" aria-hidden="true">⌄</span></button><div id="desktop-services-menu" class="service-menu-panel" data-services-panel><a href="/services/technology/" class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Technology Services</a><a href="/services/assessment/" class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Assessment Services</a></div></div>
+<a href="/#experience" class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Work</a><a href="/#clientele" class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Collaboration</a><a href="/our-story/" class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Our Story</a><a href="/#contact" class="ml-3 inline-flex items-center gap-2 rounded-full bg-ion-blue px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-ion-blueDark">Contact us <span aria-hidden="true">↗</span></a></nav>
+<button id="menu-toggle" type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-slate-700 transition hover:bg-slate-100 lg:hidden" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><svg id="menu-icon-open" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg><svg id="menu-icon-close" class="hidden h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg></button></div>
+<div id="mobile-nav" class="hidden border-t border-slate-200 bg-white lg:hidden"><nav class="flex flex-col space-y-1 px-4 py-4" aria-label="Mobile navigation"><div><button type="button" class="mobile-link flex w-full items-center justify-between rounded-xl px-4 py-3 text-base font-medium text-slate-700 hover:bg-ion-surface hover:text-ion-blue" data-mobile-services-toggle aria-expanded="false" aria-controls="mobile-services-links">Services <span aria-hidden="true">⌄</span></button><div id="mobile-services-links" class="hidden mobile-services-links"><a href="/services/technology/" class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Technology Services</a><a href="/services/assessment/" class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Assessment Services</a></div></div><a href="/#experience" class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Work</a><a href="/#clientele" class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Collaboration</a><a href="/our-story/" class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Our Story</a><a href="/#contact" class="mobile-link flex w-full items-center justify-center gap-2 rounded-full bg-ion-blue px-5 py-3 text-base font-semibold text-white">Contact us <span aria-hidden="true">↗</span></a></nav></div></header><main id="main"><section
+        id="top"
+        class="relative w-full overflow-hidden bg-ion-navy text-white"
+        aria-roledescription="carousel"
+        aria-label="LionSpace featured services"
+      >
+        <!-- Slides Container -->
+        <div id="hero-slider-track" class="relative h-[580px] w-full sm:h-[600px] lg:h-[640px]">
+
+          <!-- Slide 1 -->
+          <article class="hero-slide absolute inset-0 z-10 flex items-center opacity-100 visible" aria-roledescription="slide" aria-label="1 of 4">
+            <img
+              src="media/hero/hero-examination-centre.png"
+              width="1344"
+              height="756"
+              alt="Candidates taking a computer-based examination in a supervised test centre"
+              class="absolute inset-0 h-full w-full object-cover object-center"
+              fetchpriority="high"
+              onerror="this.onerror=null; this.src='https://placehold.co/1600x760/0b1c36/1e3a8a?text=Examination+Hall';"
+            >
+<img
+              src="media/hero/hero-examination-centre.png"
+              width="1344"
+              height="756"
+              alt="" aria-hidden="true"
+              class="absolute inset-0 h-full w-full object-cover object-center hero-image-reflection"
+              onerror="this.onerror=null; this.src='https://placehold.co/1600x760/0b1c36/1e3a8a?text=Examination+Hall';"
+            >
+            <div class="absolute inset-0 bg-gradient-to-r from-[#0b1c36]/95 via-[#0b1c36]/80 to-[#0b1c36]/25"></div>
+            <div class="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 pb-20">
+              <div class="max-w-2xl">
+                <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-wider text-ion-cyan uppercase backdrop-blur-sm">
+                  <span class="h-2 w-2 rounded-full bg-ion-cyan"></span>
+                  Examination Services · 01
+                </p>
+                <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-[54px]">
+                  One Platform.<br>
+                  <span class="text-ion-cyan">Every Examination Format.</span>
+                </h1>
+                <p class="mt-5 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg">
+                  Online, Offline &amp; Hybrid Examination Solutions, covering CBT, OMR and Pen-and-Paper examinations.
+                </p>
+                <div class="mt-8 flex flex-wrap items-center gap-4">
+                  <a href="/services/assessment/" class="inline-flex items-center gap-2 rounded-full bg-ion-blue px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/30 transition hover:bg-ion-cyan hover:text-ion-navy">
+                    Explore examination services
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <span class="text-xs font-medium tracking-wider text-slate-300 uppercase">CBT · OMR · Pen-and-Paper</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2 -->
+          <article class="hero-slide absolute inset-0 z-0 flex items-center opacity-0 invisible" aria-roledescription="slide" aria-label="2 of 4" aria-hidden="true">
+            <img
+              src="media/hero/hero-exam-operations.png"
+              width="1344"
+              height="756"
+              alt="Operations team reviewing digital dashboards together in a control room"
+              class="absolute inset-0 h-full w-full object-cover object-center"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='https://placehold.co/1600x760/0f294a/0066cc?text=End-to-End+Exam+Delivery';"
+            >
+<img
+              src="media/hero/hero-exam-operations.png"
+              width="1344"
+              height="756"
+              alt="" aria-hidden="true"
+              class="absolute inset-0 h-full w-full object-cover object-center hero-image-reflection"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='https://placehold.co/1600x760/0f294a/0066cc?text=End-to-End+Exam+Delivery';"
+            >
+            <div class="absolute inset-0 bg-gradient-to-r from-[#0b1c36]/95 via-[#0b1c36]/80 to-[#0b1c36]/25"></div>
+            <div class="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 pb-20">
+              <div class="max-w-2xl">
+                <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-wider text-ion-cyan uppercase backdrop-blur-sm">
+                  <span class="h-2 w-2 rounded-full bg-ion-cyan"></span>
+                  Examination Services · 02
+                </p>
+                <h2 class="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-[54px]">
+                  End-to-End<br>
+                  <span class="text-ion-cyan">Examination Solutions</span>
+                </h2>
+                <p class="mt-5 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg">
+                  From planning and infrastructure readiness to examination delivery, evaluation and result processing.
+                </p>
+                <div class="mt-8 flex flex-wrap items-center gap-4">
+                  <a href="/services/assessment/" class="inline-flex items-center gap-2 rounded-full bg-ion-blue px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/30 transition hover:bg-ion-cyan hover:text-ion-navy">
+                    Explore examination services
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <span class="text-xs font-medium tracking-wider text-slate-300 uppercase">Planning · Delivery · Results</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 3 -->
+          <article class="hero-slide absolute inset-0 z-0 flex items-center opacity-0 invisible" aria-roledescription="slide" aria-label="3 of 4" aria-hidden="true">
+            <img
+              src="media/hero/hero-it-team.png"
+              width="1344"
+              height="756"
+              alt="IT professionals collaborating on network and software systems"
+              class="absolute inset-0 h-full w-full object-cover object-center"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='https://placehold.co/1600x760/0b1c36/00a8e8?text=IT+Infrastructure+Solutions';"
+            >
+<img
+              src="media/hero/hero-it-team.png"
+              width="1344"
+              height="756"
+              alt="" aria-hidden="true"
+              class="absolute inset-0 h-full w-full object-cover object-center hero-image-reflection"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='https://placehold.co/1600x760/0b1c36/00a8e8?text=IT+Infrastructure+Solutions';"
+            >
+            <div class="absolute inset-0 bg-gradient-to-r from-[#0b1c36]/95 via-[#0b1c36]/80 to-[#0b1c36]/25"></div>
+            <div class="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 pb-20">
+              <div class="max-w-2xl">
+                <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-wider text-ion-cyan uppercase backdrop-blur-sm">
+                  <span class="h-2 w-2 rounded-full bg-ion-cyan"></span>
+                  Technology Services · 01
+                </p>
+                <h2 class="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-[54px]">
+                  Technology in Motion.<br>
+                  <span class="text-ion-cyan">Excellence in Action.</span>
+                </h2>
+                <p class="mt-5 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg">
+                  IT Infrastructure, Networking, Cloud &amp; Digital Technology Solutions.
+                </p>
+                <div class="mt-8 flex flex-wrap items-center gap-4">
+                  <a href="/services/technology/" class="inline-flex items-center gap-2 rounded-full bg-ion-blue px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/30 transition hover:bg-ion-cyan hover:text-ion-navy">
+                    Explore Technology services
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <span class="text-xs font-medium tracking-wider text-slate-300 uppercase">Infrastructure · Networking · Cloud</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 4 -->
+          <article class="hero-slide absolute inset-0 z-0 flex items-center opacity-0 invisible" aria-roledescription="slide" aria-label="4 of 4" aria-hidden="true">
+            <img
+              src="media/hero/hero-network-operations.png"
+              width="1344"
+              height="756"
+              alt="Network support engineer monitoring IT systems from a server operations desk"
+              class="absolute inset-0 h-full w-full object-cover object-center"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='https://placehold.co/1600x760/081529/0066cc?text=600%2B+Global+IT+Professionals';"
+            >
+<img
+              src="media/hero/hero-network-operations.png"
+              width="1344"
+              height="756"
+              alt="" aria-hidden="true"
+              class="absolute inset-0 h-full w-full object-cover object-center hero-image-reflection"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='https://placehold.co/1600x760/081529/0066cc?text=600%2B+Global+IT+Professionals';"
+            >
+            <div class="absolute inset-0 bg-gradient-to-r from-[#0b1c36]/95 via-[#0b1c36]/80 to-[#0b1c36]/25"></div>
+            <div class="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 pb-20">
+              <div class="max-w-2xl">
+                <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-wider text-ion-cyan uppercase backdrop-blur-sm">
+                  <span class="h-2 w-2 rounded-full bg-ion-cyan"></span>
+                  Technology Services · 02
+                </p>
+                <h2 class="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl lg:text-[48px]">
+                  Access to <span class="text-ion-cyan">600+ Network Engineers</span> &amp; IT Professionals Worldwide.
+                </h2>
+                <p class="mt-5 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg">
+                  Skilled professionals delivering on-site support, infrastructure deployment and technical solutions across the globe.
+                </p>
+                <div class="mt-8 flex flex-wrap items-center gap-4">
+                  <a href="/services/technology/" class="inline-flex items-center gap-2 rounded-full bg-ion-blue px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/30 transition hover:bg-ion-cyan hover:text-ion-navy">
+                    Explore Technology services
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <span class="text-xs font-medium tracking-wider text-slate-300 uppercase">On-site Support · Deployment</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Side Chevron Arrows (Desktop) -->
+        <button id="hero-prev" type="button" aria-label="Previous slide" class="hidden md:flex absolute left-4 top-1/2 z-20 h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 bg-ion-navy/50 text-white backdrop-blur-sm transition hover:bg-ion-blue hover:border-ion-blue">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+        <button id="hero-next" type="button" aria-label="Next slide" class="hidden md:flex absolute right-4 top-1/2 z-20 h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 bg-ion-navy/50 text-white backdrop-blur-sm transition hover:bg-ion-blue hover:border-ion-blue">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </button>
+
+        <!-- TCS iON-Style Bottom Progress Tabs Bar -->
+        <div class="absolute bottom-0 left-0 right-0 z-20 border-t border-white/15 bg-[#071326]/75 backdrop-blur-md">
+          <div class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+            <div id="hero-tabs" class="grid flex-1 grid-cols-2 sm:grid-cols-4" role="tablist" aria-label="Choose a hero slide">
+              <button type="button" class="hero-tab group relative px-3 py-4 text-left transition sm:px-4" data-slide="0" aria-selected="true">
+                <div class="absolute top-0 left-0 h-1 w-full bg-white/10">
+                  <div class="hero-progress-bar h-full w-0 bg-ion-cyan"></div>
+                </div>
+                <span class="block text-[10px] font-bold tracking-wider text-ion-cyan uppercase sm:text-xs">01</span>
+                <span class="block truncate text-xs font-medium text-white sm:text-sm">Examination Services</span>
+              </button>
+              <button type="button" class="hero-tab group relative px-3 py-4 text-left transition sm:px-4" data-slide="1" aria-selected="false">
+                <div class="absolute top-0 left-0 h-1 w-full bg-white/10">
+                  <div class="hero-progress-bar h-full w-0 bg-ion-cyan"></div>
+                </div>
+                <span class="block text-[10px] font-bold tracking-wider text-slate-400 uppercase group-hover:text-ion-cyan sm:text-xs">02</span>
+                <span class="block truncate text-xs font-medium text-slate-300 group-hover:text-white sm:text-sm">End-to-End Delivery</span>
+              </button>
+              <button type="button" class="hero-tab group relative hidden px-3 py-4 text-left transition sm:block sm:px-4" data-slide="2" aria-selected="false">
+                <div class="absolute top-0 left-0 h-1 w-full bg-white/10">
+                  <div class="hero-progress-bar h-full w-0 bg-ion-cyan"></div>
+                </div>
+                <span class="block text-[10px] font-bold tracking-wider text-slate-400 uppercase group-hover:text-ion-cyan sm:text-xs">03</span>
+                <span class="block truncate text-xs font-medium text-slate-300 group-hover:text-white sm:text-sm">IT Infrastructure</span>
+              </button>
+              <button type="button" class="hero-tab group relative hidden px-3 py-4 text-left transition sm:block sm:px-4" data-slide="3" aria-selected="false">
+                <div class="absolute top-0 left-0 h-1 w-full bg-white/10">
+                  <div class="hero-progress-bar h-full w-0 bg-ion-cyan"></div>
+                </div>
+                <span class="block text-[10px] font-bold tracking-wider text-slate-400 uppercase group-hover:text-ion-cyan sm:text-xs">04</span>
+                <span class="block truncate text-xs font-medium text-slate-300 group-hover:text-white sm:text-sm">Global Engineers</span>
+              </button>
+            </div>
+
+            <!-- Play / Pause Button -->
+            <button
+              id="hero-play"
+              type="button"
+              aria-label="Pause automatic slide rotation"
+              aria-pressed="false"
+              class="ml-3 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/20 bg-white/10 text-white transition hover:bg-ion-blue"
+            >
+              <svg id="icon-pause" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+              <svg id="icon-play" class="hidden h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </div>
+        </div>
+      </section><section id="why-lionspace" class="why-lionspace-section bg-ion-surface py-20 lg:py-28" aria-labelledby="why-lionspace-title">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="why-lionspace-heading">
+      <div>
+        <p class="mb-2 text-xs font-bold tracking-widest text-ion-blue uppercase">01 / Why LionSpace</p>
+        <h2 id="why-lionspace-title">Connected expertise.<br><span>Grounded delivery.</span></h2>
+      </div>
+      <p>Technology services, assessment platforms and on-ground operations come together in one connected service portfolio.</p>
+    </div>
+
+    <div class="why-lionspace-layout">
+      <article class="why-lionspace-lead">
+        <p class="why-lionspace-kicker">Built for real operating environments</p>
+        <h3>People, platforms and infrastructure—considered together.</h3>
+        <p>From test-centre readiness and digital evaluation to networks and on-site support, LionSpace works across both the technology and delivery environments.</p>
+        <div class="why-lionspace-metrics" aria-label="Technology delivery network">
+          <div><strong>600+</strong><span>network engineers worldwide</span></div>
+          <div><strong>250+</strong><span>technicians across India</span></div>
+        </div>
+      </article>
+
+      <div class="why-lionspace-points">
+        <article class="why-lionspace-point">
+          <span class="why-lionspace-number">01</span>
+          <div><h3>Assessment beyond the exam day</h3><p>Candidate setup, centre readiness, exam delivery, identity checks, evaluation and reporting are part of the assessment offering.</p></div>
+        </article>
+        <article class="why-lionspace-point">
+          <span class="why-lionspace-number">02</span>
+          <div><h3>AI support with teacher review</h3><p>AI evaluation can be reviewed, adjusted and approved by teachers before student reports are produced.</p></div>
+        </article>
+        <article class="why-lionspace-point">
+          <span class="why-lionspace-number">03</span>
+          <div><h3>Technology support across the stack</h3><p>The portfolio includes networks, cloud, data centres, cyber security, workplace technology, field services and ongoing support.</p></div>
+        </article>
+        <div class="why-lionspace-links">
+          <a href="/services/assessment/" class="why-lionspace-link why-lionspace-link-primary">Explore Assessment Services <span aria-hidden="true">↗</span></a>
+          <a href="/services/technology/" class="why-lionspace-link">Explore Technology Services <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section><section id="industries" class="border-y border-slate-200 bg-ion-surface py-20 lg:py-24" aria-labelledby="industries-title">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+            <div class="max-w-xl">
+              <p class="mb-2 text-xs font-bold tracking-widest text-ion-blue uppercase">02 / Industries We Serve</p>
+              <h2 id="industries-title" class="text-3xl font-extrabold tracking-tight text-ion-navy sm:text-4xl">
+                Different environments.<br><span class="text-ion-blue">Carefully planned delivery.</span>
+              </h2>
+            </div>
+            <p class="max-w-sm text-sm text-slate-600 sm:text-base">
+              Support shaped around each organisation’s operational setting and programme needs.
+            </p>
+          </div>
+
+          <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <article class="group rounded-2xl border border-slate-200 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-ion-blue/40 hover:shadow-lg">
+              <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-ion-blue transition group-hover:bg-ion-blue group-hover:text-white">
+                <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 32 32"><path stroke-linecap="round" stroke-linejoin="round" d="M4 27h24M7 27V12l9-6 9 6v15M12 27v-7h8v7M4 12h24M16 6V3"/></svg>
+              </div>
+              <span class="text-xs font-bold tracking-wider text-slate-400">01</span>
+              <h3 class="mt-1 text-xl font-bold text-ion-navy">Government</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">Public examination and assessment operations planned around programme requirements.</p>
+            </article>
+
+            <article class="group rounded-2xl border border-slate-200 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-ion-blue/40 hover:shadow-lg">
+              <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-ion-blue transition group-hover:bg-ion-blue group-hover:text-white">
+                <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 32 32"><path stroke-linecap="round" stroke-linejoin="round" d="M5 27h22M8 27V12h16v15M12 12V6h8v6M12 17h2m4 0h2m-8 5h2m4 0h2"/></svg>
+              </div>
+              <span class="text-xs font-bold tracking-wider text-slate-400">02</span>
+              <h3 class="mt-1 text-xl font-bold text-ion-navy">Education</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">Examination delivery, candidate workflows, OMR processing and digital evaluation support.</p>
+            </article>
+
+            <article class="group rounded-2xl border border-slate-200 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-ion-blue/40 hover:shadow-lg">
+              <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-ion-blue transition group-hover:bg-ion-blue group-hover:text-white">
+                <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 32 32"><path stroke-linecap="round" stroke-linejoin="round" d="M5 27h22M8 27V8h16v19M12 13h8M12 18h8M12 23h3m4 0h1M6 8h20"/></svg>
+              </div>
+              <span class="text-xs font-bold tracking-wider text-slate-400">03</span>
+              <h3 class="mt-1 text-xl font-bold text-ion-navy">Banking</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">Screening and assessment processes supported with planned candidate and centre operations.</p>
+            </article>
+
+            <article class="group rounded-2xl border border-slate-200 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-ion-blue/40 hover:shadow-lg">
+              <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-ion-blue transition group-hover:bg-ion-blue group-hover:text-white">
+                <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="19" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M10 29h12m-6-4v4M9 12h14m-14 5h8"/></svg>
+              </div>
+              <span class="text-xs font-bold tracking-wider text-slate-400">04</span>
+              <h3 class="mt-1 text-xl font-bold text-ion-navy">Corporate</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">Network, server, security and technical support across business environments.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="experience" class="bg-white py-20 lg:py-28" aria-labelledby="experience-title">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <div>
+              <p class="mb-2 text-xs font-bold tracking-widest text-ion-blue uppercase">03 / Work in Context</p>
+              <h2 id="experience-title" class="text-3xl font-extrabold tracking-tight text-ion-navy sm:text-4xl">Work, in context.</h2>
+              <p class="mt-2 max-w-xl text-sm text-slate-600 sm:text-base">Selected engagements and delivery scopes listed in the supplied project materials.</p>
+            </div>
+
+            <!-- Pill Tabs -->
+            <div class="inline-flex rounded-full border border-slate-200 bg-ion-surface p-1.5" role="tablist" aria-label="Select project category">
+              <button
+                type="button"
+                id="tab-exams"
+                role="tab"
+                aria-selected="true"
+                aria-controls="panel-exams"
+                class="experience-tab rounded-full bg-ion-blue px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition"
+              >
+                Examination Services
+              </button>
+              <button
+                type="button"
+                id="tab-it"
+                role="tab"
+                aria-selected="false"
+                aria-controls="panel-it"
+                class="experience-tab rounded-full px-5 py-2.5 text-sm font-semibold text-slate-600 transition hover:text-ion-navy"
+              >
+                Technology Services
+              </button>
+            </div>
+          </div>
+
+          <!-- Panel 1: Examination Projects Slider -->
+          <div id="panel-exams" role="tabpanel" aria-labelledby="tab-exams" class="experience-panel mt-10">
+            <div class="project-grid-controls mb-4 flex items-center justify-end gap-2">
+              <span class="project-page-status" aria-live="polite"></span>
+              <div class="project-dots" role="group" aria-label="Examination project pages"></div>
+              <button type="button" class="proj-prev flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-700 transition hover:border-ion-blue hover:bg-ion-blue hover:text-white" aria-label="Previous examination project">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+              </button>
+              <button type="button" class="proj-next flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-700 transition hover:border-ion-blue hover:bg-ion-blue hover:text-white" aria-label="Next examination project">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+
+            <div class="project-track pb-4">
+              <article class="flex w-[88vw] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:shadow-lg sm:w-[360px]">
+                <img src="media/exam/exam-hall.webp" alt="MAHAJYOTI" class="h-48 w-full object-cover" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/600x360/0b1c36/ffffff?text=MAHAJYOTI';">
+                <div class="flex flex-1 flex-col p-6">
+                  <span class="mb-2 inline-block w-fit rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold tracking-wider text-ion-blue uppercase">Exam Centre Ops · Oct 2024</span>
+                  <h3 class="text-xl font-bold text-ion-navy">MAHAJYOTI</h3>
+                  <p class="mt-2 text-sm text-slate-600">Exam-centre booking, manpower deployment and project management.</p>
+                  <ul class="mt-4 flex flex-wrap gap-2">
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Centre booking</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Manpower deployment</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Project management</li>
+                  </ul>
+
+                </div>
+              </article>
+
+              <article class="flex w-[88vw] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:shadow-lg sm:w-[360px]">
+                <img src="media/exam/exam-centre-coordination.webp" alt="BIRD EXAM" class="h-48 w-full object-cover" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/600x360/0f294a/ffffff?text=BIRD+EXAM';">
+                <div class="flex flex-1 flex-col p-6">
+                  <span class="mb-2 inline-block w-fit rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold tracking-wider text-ion-blue uppercase">Exam Centre Ops · Feb 2025</span>
+                  <h3 class="text-xl font-bold text-ion-navy">BIRD EXAM</h3>
+                  <p class="mt-2 text-sm text-slate-600">Exam-centre booking, manpower deployment and project management.</p>
+                  <ul class="mt-4 flex flex-wrap gap-2">
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Centre readiness</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Manpower deployment</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Programme coordination</li>
+                  </ul>
+                 
+                </div>
+              </article>
+
+              <article class="flex w-[88vw] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:shadow-lg sm:w-[360px]">
+                <img src="media/exam/exam-script-evaluation.webp" alt="MSBTE EXAM" class="h-48 w-full object-cover" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/600x360/0066cc/ffffff?text=MSBTE+EXAM';">
+                <div class="flex flex-1 flex-col p-6">
+                  <span class="mb-2 inline-block w-fit rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold tracking-wider text-ion-blue uppercase">Logistics &amp; Training · Jun 2025</span>
+                  <h3 class="text-xl font-bold text-ion-navy">MSBTE EXAM</h3>
+                  <p class="mt-2 text-sm text-slate-600">Exam logistics and digital-scanning training for 283 resources.</p>
+                  <ul class="mt-4 flex flex-wrap gap-2">
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Exam logistics</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Digital scanning</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">283 resources</li>
+                  </ul>
+                 
+                </div>
+              </article>
+
+              <article class="flex w-[88vw] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:shadow-lg sm:w-[360px]">
+                <img src="media/exam/exam-hall.webp" alt="IMU / FRI DEHRADUN" class="h-48 w-full object-cover" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/600x360/0b1c36/00a8e8?text=IMU+%2F+FRI';">
+                <div class="flex flex-1 flex-col p-6">
+                  <span class="mb-2 inline-block w-fit rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold tracking-wider text-ion-blue uppercase">Offline &amp; CBT · 2026</span>
+                  <h3 class="text-xl font-bold text-ion-navy">IMU / FRI DEHRADUN</h3>
+                  <p class="mt-2 text-sm text-slate-600">Offline examination at IMU Mumbai; CBT recruitment examination support at FRI Dehradun.</p>
+                  <ul class="mt-4 flex flex-wrap gap-2">
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Offline exam ops</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">CBT recruitment</li>
+                  </ul>
+                
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel 2: IT Projects Slider -->
+          <div id="panel-it" role="tabpanel" aria-labelledby="tab-it" class="experience-panel mt-10 hidden">
+            <div class="project-grid-controls mb-4 flex items-center justify-end gap-2">
+              <span class="project-page-status" aria-live="polite"></span>
+              <div class="project-dots" role="group" aria-label="Technology project pages"></div>
+              <button type="button" class="proj-prev flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-700 transition hover:border-ion-blue hover:bg-ion-blue hover:text-white" aria-label="Previous IT project">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+              </button>
+              <button type="button" class="proj-next flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-700 transition hover:border-ion-blue hover:bg-ion-blue hover:text-white" aria-label="Next IT project">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+
+            <div class="project-track pb-4">
+              <article class="flex w-[88vw] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:shadow-lg sm:w-[360px]">
+                <img src="media/it/it-network-engineer.webp" alt="POLYCAB Gujarat" class="h-48 w-full object-cover" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/600x360/0b1c36/ffffff?text=POLYCAB';">
+                <div class="flex flex-1 flex-col p-6">
+                  <span class="mb-2 inline-block w-fit rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold tracking-wider text-ion-blue uppercase">Assess &amp; Deploy · 2024</span>
+                  <h3 class="text-xl font-bold text-ion-navy">POLYCAB · GUJARAT</h3>
+                  <p class="mt-2 text-sm text-slate-600">IT infrastructure assessment and network deployment.</p>
+                  <ul class="mt-4 flex flex-wrap gap-2">
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Infrastructure assessment</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Network deployment</li>
+                  </ul>
+                
+                </div>
+              </article>
+
+              <article class="flex w-[88vw] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:shadow-lg sm:w-[360px]">
+                <img src="media/it/it-service-desk.webp" alt="Tata BlueScope Steel" class="h-48 w-full object-cover" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/600x360/0066cc/ffffff?text=Tata+BlueScope';">
+                <div class="flex flex-1 flex-col p-6">
+                  <span class="mb-2 inline-block w-fit rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold tracking-wider text-ion-blue uppercase">Survey &amp; Field Support · 2024</span>
+                  <h3 class="text-xl font-bold text-ion-navy">TATA BLUESCOPE STEEL</h3>
+                  <p class="mt-2 text-sm text-slate-600">Infrastructure surveys and technical manpower for project work at MIDC locations.</p>
+                  <ul class="mt-4 flex flex-wrap gap-2">
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Infrastructure surveys</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">MIDC locations</li>
+                  </ul>
+                
+                </div>
+              </article>
+
+              <article class="flex w-[88vw] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:shadow-lg sm:w-[360px]">
+                <img src="media/it/it-digital-collaboration.webp" alt="Signify Bangalore" class="h-48 w-full object-cover" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/600x360/0f294a/ffffff?text=SIGNIFY';">
+                <div class="flex flex-1 flex-col p-6">
+                  <span class="mb-2 inline-block w-fit rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold tracking-wider text-ion-blue uppercase">Network Migration · 2025</span>
+                  <h3 class="text-xl font-bold text-ion-navy">SIGNIFY · BANGALORE</h3>
+                  <p class="mt-2 text-sm text-slate-600">Network-port migration and segregation.</p>
+                  <ul class="mt-4 flex flex-wrap gap-2">
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Port migration</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Network segregation</li>
+                  </ul>
+                
+                </div>
+              </article>
+
+              <article class="flex w-[88vw] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:shadow-lg sm:w-[360px]">
+                <img src="media/it/it-network-engineer.webp" alt="Tata Power Solar" class="h-48 w-full object-cover" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/600x360/0b1c36/00a8e8?text=Tata+Power+Solar';">
+                <div class="flex flex-1 flex-col p-6">
+                  <span class="mb-2 inline-block w-fit rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold tracking-wider text-ion-blue uppercase">Server Services · 2024–26</span>
+                  <h3 class="text-xl font-bold text-ion-navy">TATA POWER SOLAR</h3>
+                  <p class="mt-2 text-sm text-slate-600">Server installation and infrastructure migration across multiple engagements.</p>
+                  <ul class="mt-4 flex flex-wrap gap-2">
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Server installation</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Infra migration</li>
+                  </ul>
+                
+                </div>
+              </article>
+
+              <article class="flex w-[88vw] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:shadow-lg sm:w-[360px]">
+                <img src="media/it/it-team-planning.webp" alt="Tata Power" class="h-48 w-full object-cover" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/600x360/0066cc/ffffff?text=Tata+Power';">
+                <div class="flex flex-1 flex-col p-6">
+                  <span class="mb-2 inline-block w-fit rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold tracking-wider text-ion-blue uppercase">SCADA Connectivity · 2025</span>
+                  <h3 class="text-xl font-bold text-ion-navy">TATA POWER</h3>
+                  <p class="mt-2 text-sm text-slate-600">Multi-location SCADA and network connectivity.</p>
+                  <ul class="mt-4 flex flex-wrap gap-2">
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">SCADA connectivity</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Network support</li>
+                  </ul>
+                
+                </div>
+              </article>
+
+              <article class="flex w-[88vw] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:shadow-lg sm:w-[360px]">
+                <img src="media/it/it-service-desk.webp" alt="International Projects" class="h-48 w-full object-cover" loading="lazy" onerror="this.onerror=null; this.src='https://placehold.co/600x360/081529/ffffff?text=International+Projects';">
+                <div class="flex flex-1 flex-col p-6">
+                  <span class="mb-2 inline-block w-fit rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold tracking-wider text-ion-blue uppercase">Network &amp; Security · 2024–25</span>
+                  <h3 class="text-xl font-bold text-ion-navy">INTERNATIONAL PROJECTS</h3>
+                  <p class="mt-2 text-sm text-slate-600">Firewall migration in Hong Kong; network-device OS upgrade in Jakarta; technical support in Ukraine and South Korea.</p>
+                  <ul class="mt-4 flex flex-wrap gap-2">
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Hong Kong</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Jakarta</li>
+                    <li class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">Ukraine &amp; S. Korea</li>
+                  </ul>
+                
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <p class="mt-6 text-xs text-slate-500">
+            Project references are transcribed from the supplied company material. Some broader assessment experience reflects leadership’s prior engagements and should not be read as standalone LionSpace company work.
+          </p>
+        </div>
+      </section>
+      <section id="clientele" class="border-y border-slate-200 bg-ion-surface py-20 lg:py-24" aria-labelledby="clientele-title">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+            <div>
+              <p class="mb-2 text-xs font-bold tracking-widest text-ion-blue uppercase">04 / Collaboration</p>
+              <h2 id="clientele-title" class="text-3xl font-extrabold tracking-tight text-ion-navy sm:text-4xl">
+                Our clientele. <span class="text-ion-blue">Work, in focus.</span>
+              </h2>
+            </div>
+            <p class="max-w-sm text-sm text-slate-600">Selected organisations and collaborators referenced in the company profile.</p>
+          </div>
+
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 lg:p-10">
+            <div class="mb-6 flex items-center justify-between border-b border-slate-100 pb-4 text-xs font-bold tracking-wider text-slate-400 uppercase">
+              <span>Clients &amp; Collaborators</span>
+              <span class="text-ion-blue">10 Organisations</span>
+            </div>
+            <div class="client-logo-marquee" tabindex="0" aria-label="Client and collaborator logos. Hover or focus to pause scrolling."><div class="client-logo-track"><div class="client-logo-set"><div class="client-logo-slot"><img src="/media/client-esp-global-services.png" alt="ESP Global Services" loading="lazy"><small>ESP Global Services</small></div><div class="client-logo-slot"><img src="/media/client-tata-bluescope-steel.png" alt="Tata BlueScope Steel" loading="lazy"><small>Tata BlueScope Steel</small></div><div class="client-logo-slot"><img src="/media/client-indian-maritime-university.png" alt="Indian Maritime University" loading="lazy"><small>Indian Maritime University</small></div><div class="client-logo-slot"><img src="/media/client-la-technologies.png" alt="LA Technologies" loading="lazy"><small>LA Technologies</small></div><div class="client-logo-slot"><img src="/media/client-apchem-electricals.png" alt="APCHEM Electricals" loading="lazy"><small>APCHEM Electricals</small></div><div class="client-logo-slot"><img src="/media/client-dse.png" alt="DSE" loading="lazy"><small>DSE</small></div><div class="client-logo-slot"><img src="/media/client-kririt-india.png" alt="Kririt India" loading="lazy"><small>Kririt India</small></div><div class="client-logo-slot"><img src="/media/client-lepton.png" alt="Lepton" loading="lazy"><small>Lepton</small></div><div class="client-logo-slot"><img src="/media/client-coempt.png" alt="COEMPT" loading="lazy"><small>COEMPT</small></div><div class="client-logo-slot"><img src="/media/client-maha-industry.png" alt="Maha Industry" loading="lazy"><small>Maha Industry</small></div></div><div class="client-logo-set" aria-hidden="true"><div class="client-logo-slot"><img src="/media/client-esp-global-services.png" alt="" loading="lazy"><small>ESP Global Services</small></div><div class="client-logo-slot"><img src="/media/client-tata-bluescope-steel.png" alt="" loading="lazy"><small>Tata BlueScope Steel</small></div><div class="client-logo-slot"><img src="/media/client-indian-maritime-university.png" alt="" loading="lazy"><small>Indian Maritime University</small></div><div class="client-logo-slot"><img src="/media/client-la-technologies.png" alt="" loading="lazy"><small>LA Technologies</small></div><div class="client-logo-slot"><img src="/media/client-apchem-electricals.png" alt="" loading="lazy"><small>APCHEM Electricals</small></div><div class="client-logo-slot"><img src="/media/client-dse.png" alt="" loading="lazy"><small>DSE</small></div><div class="client-logo-slot"><img src="/media/client-kririt-india.png" alt="" loading="lazy"><small>Kririt India</small></div><div class="client-logo-slot"><img src="/media/client-lepton.png" alt="" loading="lazy"><small>Lepton</small></div><div class="client-logo-slot"><img src="/media/client-coempt.png" alt="" loading="lazy"><small>COEMPT</small></div><div class="client-logo-slot"><img src="/media/client-maha-industry.png" alt="" loading="lazy"><small>Maha Industry</small></div></div></div></div>
+      </section>
+
+      <!-- <section id="glance" class="bg-ion-navy py-16 text-white" aria-labelledby="glance-title">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <p id="glance-title" class="mb-8 text-center text-xs font-bold tracking-widest text-ion-cyan uppercase">05 / At a Glance</p>
+          <div class="grid gap-8 text-center sm:grid-cols-2 lg:grid-cols-4">
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm">
+              <strong class="stat-number block text-4xl font-extrabold text-white sm:text-5xl" data-count="2021">2021</strong>
+              <span class="mt-2 block text-sm text-slate-300">Founded</span>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm">
+              <strong class="stat-number block text-4xl font-extrabold text-white sm:text-5xl" data-count="2023">2023</strong>
+              <span class="mt-2 block text-sm text-slate-300">Incorporated</span>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm">
+              <strong class="stat-number block text-4xl font-extrabold text-ion-cyan sm:text-5xl" data-count="15" data-suffix="+">15+</strong>
+              <span class="mt-2 block text-sm text-slate-300">Years of assessment experience across leadership</span>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm">
+              <strong class="stat-number block text-4xl font-extrabold text-ion-cyan sm:text-5xl" data-count="27" data-suffix="+">27+</strong>
+              <span class="mt-2 block text-sm text-slate-300">Countries of IT service reach reported in the profile</span>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <section id="glance" class="relative overflow-hidden bg-ion-navy py-20 text-white lg:py-24" aria-labelledby="glance-title">
+        <!-- Background glow -->
+        <div class="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full bg-cyan-400/20 blur-3xl" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute -bottom-32 -right-20 h-96 w-96 rounded-full bg-blue-600/30 blur-3xl" aria-hidden="true"></div>
+
+        <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <p id="glance-title" class="mb-10 text-center text-xs font-bold uppercase tracking-[0.3em] text-ion-cyan">05 / At a Glance</p>
+
+          <div class="grid gap-6 text-center sm:grid-cols-2 lg:grid-cols-4">
+            <div class="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-white/[0.02] p-8 transition duration-300 hover:-translate-y-2 hover:border-cyan-400/50 hover:shadow-[0_20px_50px_-12px_rgba(0,168,232,0.45)]">
+              <span class="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-cyan-300 to-transparent opacity-50 group-hover:opacity-100"></span>
+              <strong class="stat-number block bg-gradient-to-br from-white via-sky-200 to-cyan-400 bg-clip-text text-5xl font-extrabold tabular-nums text-transparent lg:text-6xl" data-count="2021">2021</strong>
+              <span class="mt-3 block text-sm text-slate-300">Founded</span>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-white/[0.02] p-8 transition duration-300 hover:-translate-y-2 hover:border-cyan-400/50 hover:shadow-[0_20px_50px_-12px_rgba(0,168,232,0.45)]">
+              <span class="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-cyan-300 to-transparent opacity-50 group-hover:opacity-100"></span>
+              <strong class="stat-number block bg-gradient-to-br from-white via-sky-200 to-cyan-400 bg-clip-text text-5xl font-extrabold tabular-nums text-transparent lg:text-6xl" data-count="2023">2023</strong>
+              <span class="mt-3 block text-sm text-slate-300">Incorporated</span>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-white/[0.02] p-8 transition duration-300 hover:-translate-y-2 hover:border-cyan-400/50 hover:shadow-[0_20px_50px_-12px_rgba(0,168,232,0.45)]">
+              <span class="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-cyan-300 to-transparent opacity-50 group-hover:opacity-100"></span>
+              <strong class="stat-number block bg-gradient-to-br from-white via-sky-200 to-cyan-400 bg-clip-text text-5xl font-extrabold tabular-nums text-transparent lg:text-6xl" data-count="15" data-suffix="+">15+</strong>
+              <span class="mt-3 block text-sm text-slate-300">Years of assessment experience across leadership</span>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-white/[0.02] p-8 transition duration-300 hover:-translate-y-2 hover:border-cyan-400/50 hover:shadow-[0_20px_50px_-12px_rgba(0,168,232,0.45)]">
+              <span class="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-cyan-300 to-transparent opacity-50 group-hover:opacity-100"></span>
+              <strong class="stat-number block bg-gradient-to-br from-white via-sky-200 to-cyan-400 bg-clip-text text-5xl font-extrabold tabular-nums text-transparent lg:text-6xl" data-count="27" data-suffix="+">27+</strong>
+              <span class="mt-3 block text-sm text-slate-300">Countries of IT service reach reported in the profile</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <!-- <section id="contact" class="bg-white py-20 lg:py-28" aria-labelledby="contact-title">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-12 rounded-3xl border border-slate-200 bg-ion-surface p-6 shadow-sm sm:p-10 lg:grid-cols-12 lg:p-14">
+            <div class="lg:col-span-5">
+              <p class="mb-2 text-xs font-bold tracking-widest text-ion-blue uppercase">08 / Start a Conversation</p>
+              <h2 id="contact-title" class="text-3xl font-extrabold tracking-tight text-ion-navy sm:text-4xl">
+                Tell us what<br><span class="text-ion-blue">needs to move.</span>
+              </h2>
+              <p class="mt-4 text-base text-slate-600">Share a little about your exam programme or technology requirement. We’ll prepare an email draft for the LionSpace team.</p>
+              <a href="mailto:connect@lionspace.in" class="mt-6 inline-flex items-center gap-2 text-lg font-bold text-ion-blue transition hover:text-ion-blueDark">
+                connect@lionspace.in <span aria-hidden="true">↗</span>
+              </a>
+              <p class="mt-2 text-xs text-slate-500">The supplied brochure says the team responds within 24 hours.</p>
+            </div>
+
+            <form id="contact-form" class="space-y-5 lg:col-span-7" novalidate>
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="contact-name" class="mb-1.5 block text-sm font-semibold text-ion-navy">Your name</label>
+                  <input id="contact-name" name="name" required maxlength="100" placeholder="Full name" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-ion-blue focus:ring-2 focus:ring-ion-blue/20">
+                  <span id="name-error" class="mt-1 hidden text-xs text-red-600">Please enter your name.</span>
+                </div>
+                <div>
+                  <label for="contact-email" class="mb-1.5 block text-sm font-semibold text-ion-navy">Email address</label>
+                  <input id="contact-email" name="email" type="email" required maxlength="200" placeholder="you@company.com" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-ion-blue focus:ring-2 focus:ring-ion-blue/20">
+                  <span id="email-error" class="mt-1 hidden text-xs text-red-600">Please enter a valid email address.</span>
+                </div>
+              </div>
+              <div>
+                <label for="contact-phone" class="mb-1.5 block text-sm font-semibold text-ion-navy">Phone <span class="font-normal text-slate-400">(optional)</span></label>
+                <input id="contact-phone" name="phone" type="tel" maxlength="40" placeholder="+91 98765 43210" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-ion-blue focus:ring-2 focus:ring-ion-blue/20">
+              </div>
+              <div>
+                <label for="contact-message" class="mb-1.5 block text-sm font-semibold text-ion-navy">How can we help?</label>
+                <textarea id="contact-message" name="message" rows="4" required placeholder="Tell us about your examination programme or IT requirement..." class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-ion-blue focus:ring-2 focus:ring-ion-blue/20"></textarea>
+                <span id="message-error" class="mt-1 hidden text-xs text-red-600">Please add a brief message.</span>
+              </div>
+              <button type="submit" class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-ion-blue px-8 py-3.5 text-sm font-semibold text-white shadow-sm transition hover:bg-ion-blueDark sm:w-auto">
+                Prepare Email Draft <span aria-hidden="true">↗</span>
+              </button>
+              <p id="form-toast" class="hidden rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800"></p>
+            </form>
+          </div>
+
+          <div class="mt-8 grid gap-5 lg:grid-cols-3" aria-label="Contact details">
+            <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+              <iframe
+                class="h-44 w-full border-0"
+                src="https://maps.google.com/maps?q=Lakeshore%20Club%20House%20Palava%2C%20Lodha%2C%20India&output=embed"
+                title="Map showing Lakeshore Club Palava, Lodha"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+              <div class="p-5">
+                <p class="text-[10px] font-bold tracking-widest text-ion-blue uppercase">01 / Our location</p>
+                <h3 class="mt-2 text-base font-bold text-ion-navy">Lakeshore Club Palava, Lodha</h3>
+                <a class="mt-2 inline-flex text-sm text-slate-600 underline decoration-slate-300 underline-offset-4 hover:text-ion-blue" href="https://www.google.com/maps/search/?api=1&amp;query=Lakeshore+Club+House+Palava%2C+Lodha%2C+India" target="_blank" rel="noopener noreferrer">India · Open map ↗</a>
+              </div>
+            </article>
+
+            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-7">
+              <p class="text-[10px] font-bold tracking-widest text-ion-blue uppercase">02 / WhatsApp support</p>
+              <h3 class="mt-3 text-xl font-bold text-ion-navy">+91 99701 22913</h3>
+              <div class="mt-4 flex flex-wrap gap-4 text-sm">
+                <a class="font-semibold text-ion-blue hover:text-ion-blueDark" href="tel:+919970122913">Call the team ↗</a>
+                <a class="font-semibold text-ion-blue hover:text-ion-blueDark" href="https://wa.me/919970122913" target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a>
+              </div>
+            </article>
+
+            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-7">
+              <p class="text-[10px] font-bold tracking-widest text-ion-blue uppercase">03 / Email us</p>
+              <h3 class="mt-3 break-words text-xl font-bold text-ion-navy">connect@lionspace.in</h3>
+              <a class="mt-4 inline-flex text-sm font-semibold text-ion-blue hover:text-ion-blueDark" href="mailto:connect@lionspace.in">Send us an email ↗</a>
+            </article>
+          </div>
+        </div>
+      </section> -->
+    <section id="contact" class="bg-white py-20 lg:py-28" aria-labelledby="contact-title">
+      <style>
+        .ls-contact { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 32px; }
+        .ls-contact .item { display: flex; align-items: center; gap: 16px; padding: 22px; min-width: 0;
+          border: 1px solid #e2e8f0; border-radius: 16px; background: #fff; transition: .25s; }
+        .ls-contact .item:hover { transform: translateY(-4px); border-color: var(--c); box-shadow: 0 14px 30px rgba(11,28,54,.1); }
+        .ls-contact .icon { display: grid; place-items: center; flex: 0 0 52px; height: 52px; border-radius: 50%; background: var(--c); color: #fff; }
+        .ls-contact .icon svg { width: 26px; height: 26px; }
+        .ls-contact .text { min-width: 0; }
+        .ls-contact small { display: block; font-size: 12px; color: #64748b; }
+        .ls-contact strong { display: block; font-size: 17px; color: #0b1c36; overflow-wrap: anywhere; }
+        .ls-contact .map { grid-column: 1 / -1; min-width: 0; overflow: hidden; border: 1px solid #e2e8f0; border-radius: 16px; background: #fff; }
+        .ls-contact iframe { display: block; width: 100% !important; height: 240px !important; border: 0; }
+        .ls-contact .map .item { border: 0; border-radius: 0; box-shadow: none; transform: none; }
+        @media (max-width: 900px) { .ls-contact { grid-template-columns: minmax(0, 1fr); } }
+      </style>
+
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-12 rounded-3xl border border-slate-200 bg-ion-surface p-6 shadow-sm sm:p-10 lg:grid-cols-12 lg:p-14">
+          <div class="lg:col-span-5">
+            <p class="mb-2 text-xs font-bold tracking-widest text-ion-blue uppercase">06 / Start a Conversation</p>
+            <h2 id="contact-title" class="text-3xl font-extrabold tracking-tight text-ion-navy sm:text-4xl">
+              Tell us what<br><span class="text-ion-blue">needs to move.</span>
+            </h2>
+            <p class="mt-4 text-base text-slate-600">Share a little about your exam programme or technology requirement. We’ll prepare an email draft for the LionSpace team.</p>
+            <a href="mailto:connect@lionspace.in" class="mt-6 inline-flex items-center gap-2 text-lg font-bold text-ion-blue transition hover:text-ion-blueDark">
+              connect@lionspace.in <span aria-hidden="true">↗</span>
+            </a>
+            <p class="mt-2 text-xs text-slate-500">The supplied brochure says the team responds within 24 hours.</p>
+          </div>
+
+          <form id="contact-form" class="space-y-5 lg:col-span-7" novalidate>
+            <div class="grid gap-5 sm:grid-cols-2">
+              <div>
+                <label for="contact-name" class="mb-1.5 block text-sm font-semibold text-ion-navy">Your name</label>
+                <input id="contact-name" name="name" required maxlength="100" placeholder="Full name" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-ion-blue focus:ring-2 focus:ring-ion-blue/20">
+                <span id="name-error" class="mt-1 hidden text-xs text-red-600">Please enter your name.</span>
+              </div>
+              <div>
+                <label for="contact-email" class="mb-1.5 block text-sm font-semibold text-ion-navy">Email address</label>
+                <input id="contact-email" name="email" type="email" required maxlength="200" placeholder="you@company.com" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-ion-blue focus:ring-2 focus:ring-ion-blue/20">
+                <span id="email-error" class="mt-1 hidden text-xs text-red-600">Please enter a valid email address.</span>
+              </div>
+            </div>
+            <div>
+              <label for="contact-phone" class="mb-1.5 block text-sm font-semibold text-ion-navy">Phone <span class="font-normal text-slate-400">(optional)</span></label>
+              <input id="contact-phone" name="phone" type="tel" maxlength="40" placeholder="+91 98765 43210" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-ion-blue focus:ring-2 focus:ring-ion-blue/20">
+            </div>
+            <div>
+              <label for="contact-message" class="mb-1.5 block text-sm font-semibold text-ion-navy">How can we help?</label>
+              <textarea id="contact-message" name="message" rows="4" required placeholder="Tell us about your examination programme or IT requirement..." class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-ion-blue focus:ring-2 focus:ring-ion-blue/20"></textarea>
+              <span id="message-error" class="mt-1 hidden text-xs text-red-600">Please add a brief message.</span>
+            </div>
+            <button type="submit" class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-ion-blue px-8 py-3.5 text-sm font-semibold text-white shadow-sm transition hover:bg-ion-blueDark sm:w-auto">
+              Prepare Email Draft <span aria-hidden="true">↗</span>
+            </button>
+            <p id="form-toast" class="hidden rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800"></p>
+          </form>
+        </div>
+
+        <div class="ls-contact" aria-label="Contact details">
+          <a class="item" style="--c:#0066cc" href="tel:+919970122913">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+            </span>
+            <span class="text"><small>Call the team</small><strong>+91 99701 22913</strong></span>
+          </a>
+
+          <a class="item" style="--c:#25d366" href="https://wa.me/919970122913" target="_blank" rel="noopener noreferrer">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.8zM20.5 3.5A11.8 11.8 0 0 0 12 0C5.5 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.7a11.9 11.9 0 0 0 5.7 1.4c6.5 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3z"/></svg>
+            </span>
+            <span class="text"><small>Chat on WhatsApp</small><strong>+91 99701 22913</strong></span>
+          </a>
+
+          <a class="item" style="--c:#ea580c" href="mailto:connect@lionspace.in">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </span>
+            <span class="text"><small>Email us</small><strong>connect@lionspace.in</strong></span>
+          </a>
+
+          <div class="map">
+            <iframe src="https://maps.google.com/maps?q=Lakeshore%20Club%20House%20Palava%2C%20Lodha%2C%20India&z=15&output=embed" width="100%" height="240" title="Map showing Lakeshore Club Palava, Lodha" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <a class="item" style="--c:#0b1c36" href="https://www.google.com/maps/search/?api=1&amp;query=Lakeshore+Club+House+Palava%2C+Lodha%2C+India" target="_blank" rel="noopener noreferrer">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              </span>
+              <span class="text"><small>Our location · Open map</small><strong>Lakeshore Club Palava, Lodha</strong></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    </main>
+      
+      <footer class="bg-ion-navy py-12 text-slate-300">
+        <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 sm:flex-row sm:px-6 lg:px-8"><div class="flex flex-col items-center gap-2 sm:items-start"><a href="/" class="text-lg font-extrabold tracking-tight text-white">LionSpace <span class="text-ion-cyan">Global Tech</span></a><p class="text-xs text-slate-400">Assessment and technology services, delivered together.</p></div><nav class="flex flex-wrap justify-center gap-5 text-xs font-medium text-slate-300" aria-label="Footer navigation"><a href="/services/technology/">Technology Services</a><a href="/services/assessment/">Assessment Services</a><a href="/#experience">Work</a><a href="/#clientele">Collaboration</a><a href="/our-story/">Our Story</a><a href="/#contact">Contact</a><a href="mailto:connect@lionspace.in" class="text-ion-cyan">connect@lionspace.in</a></nav><p class="text-xs text-slate-500">&copy; 2026 LionSpace Global Tech.</p></div></footer><script src="/site-navigation.js"></script><script>
+      document.addEventListener('DOMContentLoaded', () => {
+
+
+        /* 2. TCS iON-Style Hero Slider */
+        const slides = Array.from(document.querySelectorAll('.hero-slide'));
+        slides.forEach(slide => {
+          const heading = slide.querySelector('h1');
+          if (heading && !heading.querySelector('.hero-heading-reflection')) {
+            const reflection = document.createElement('span');
+            reflection.className = 'hero-heading-reflection';
+            reflection.setAttribute('aria-hidden', 'true');
+            reflection.innerHTML = heading.innerHTML;
+            heading.append(reflection);
+          }
+        });
+        const heroTabs = Array.from(document.querySelectorAll('.hero-tab'));
+        const prevBtn = document.getElementById('hero-prev');
+        const nextBtn = document.getElementById('hero-next');
+        const playBtn = document.getElementById('hero-play');
+        const iconPause = document.getElementById('icon-pause');
+        const iconPlay = document.getElementById('icon-play');
+        const heroSection = document.getElementById('top');
+
+        let currentSlide = 0;
+        let isPlaying = true;
+        let slideTimer = null;
+        const SLIDE_DURATION = 6000;
+
+        function goToSlide(index) {
+          currentSlide = (index + slides.length) % slides.length;
+
+          slides.forEach((slide, i) => {
+            const active = i === currentSlide;
+            slide.classList.toggle('opacity-100', active);
+            slide.classList.toggle('visible', active);
+            slide.classList.toggle('z-10', active);
+            slide.classList.toggle('opacity-0', !active);
+            slide.classList.toggle('invisible', !active);
+            slide.classList.toggle('z-0', !active);
+            slide.setAttribute('aria-hidden', active ? 'false' : 'true');
+          });
+
+          heroTabs.forEach((tab, i) => {
+            const active = i === currentSlide;
+            tab.setAttribute('aria-selected', active ? 'true' : 'false');
+            const bar = tab.querySelector('.hero-progress-bar');
+            const num = tab.querySelector('span:first-of-type');
+            const label = tab.querySelector('span:last-of-type');
+
+            bar.classList.remove('hero-progress-active', 'hero-progress-paused');
+            bar.style.width = '0%';
+            void bar.offsetWidth; // trigger reflow
+
+            if (active && isPlaying) {
+              bar.classList.add('hero-progress-active');
+            } else if (active && !isPlaying) {
+              bar.style.width = '100%';
+            }
+
+            if (num) num.className = active
+              ? 'block text-[10px] font-bold tracking-wider text-ion-cyan uppercase sm:text-xs'
+              : 'block text-[10px] font-bold tracking-wider text-slate-400 uppercase group-hover:text-ion-cyan sm:text-xs';
+            if (label) label.className = active
+              ? 'block truncate text-xs font-medium text-white sm:text-sm'
+              : 'block truncate text-xs font-medium text-slate-300 group-hover:text-white sm:text-sm';
+          });
+
+          resetTimer();
+        }
+
+        function resetTimer() {
+          clearInterval(slideTimer);
+          if (isPlaying) {
+            slideTimer = setInterval(() => goToSlide(currentSlide + 1), SLIDE_DURATION);
+          }
+        }
+
+        prevBtn.addEventListener('click', () => goToSlide(currentSlide - 1));
+        nextBtn.addEventListener('click', () => goToSlide(currentSlide + 1));
+        heroTabs.forEach((tab, idx) => tab.addEventListener('click', () => goToSlide(idx)));
+
+        playBtn.addEventListener('click', () => {
+          isPlaying = !isPlaying;
+          playBtn.setAttribute('aria-pressed', (!isPlaying).toString());
+          iconPause.classList.toggle('hidden', !isPlaying);
+          iconPlay.classList.toggle('hidden', isPlaying);
+          goToSlide(currentSlide);
+        });
+
+        // Touch swipe support for Hero Slider
+        let touchStartX = 0;
+        heroSection.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+        heroSection.addEventListener('touchend', e => {
+          const diff = touchStartX - e.changedTouches[0].screenX;
+          if (Math.abs(diff) > 50) {
+            goToSlide(diff > 0 ? currentSlide + 1 : currentSlide - 1);
+          }
+        }, { passive: true });
+
+        if (slides.length) goToSlide(0);
+
+        /* 3. "Work, in Context" Tabs & Sliders */
+        const expTabs = document.querySelectorAll('.experience-tab');
+        const expPanels = document.querySelectorAll('.experience-panel');
+
+        expTabs.forEach(tab => {
+          tab.addEventListener('click', () => {
+            const targetId = tab.getAttribute('aria-controls');
+            expTabs.forEach(t => {
+              const active = t === tab;
+              t.setAttribute('aria-selected', active ? 'true' : 'false');
+              t.classList.toggle('bg-ion-blue', active);
+              t.classList.toggle('text-white', active);
+              t.classList.toggle('shadow-sm', active);
+              t.classList.toggle('text-slate-600', !active);
+            });
+            expPanels.forEach(p => {
+              p.classList.toggle('hidden', p.id !== targetId);
+            });
+          });
+        });
+
+        /* 5. Stats Count-Up Animation */
+        const stats = document.querySelectorAll('.stat-number');
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            const target = parseInt(el.getAttribute('data-count'), 10);
+            const suffix = el.getAttribute('data-suffix') || '';
+            const start = target > 1000 ? target - 40 : 0;
+            const duration = 900;
+            const startTime = performance.now();
+
+            function tick(now) {
+              const progress = Math.min((now - startTime) / duration, 1);
+              const val = Math.floor(start + (target - start) * progress);
+              el.textContent = val + suffix;
+              if (progress < 1) requestAnimationFrame(tick);
+            }
+            requestAnimationFrame(tick);
+            observer.unobserve(el);
+          });
+        }, { threshold: 0.4 });
+        stats.forEach(s => observer.observe(s));
+
+        /* 6. Contact Form Validation & Mailto Draft */
+        const form = document.getElementById('contact-form');
+        const toast = document.getElementById('form-toast');
+        form.addEventListener('submit', e => {
+          e.preventDefault();
+          const name = document.getElementById('contact-name').value.trim();
+          const email = document.getElementById('contact-email').value.trim();
+          const phone = document.getElementById('contact-phone').value.trim();
+          const msg = document.getElementById('contact-message').value.trim();
+
+          let valid = true;
+          document.getElementById('name-error').classList.toggle('hidden', !!name);
+          if (!name) valid = false;
+
+          const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+          document.getElementById('email-error').classList.toggle('hidden', emailValid);
+          if (!emailValid) valid = false;
+
+          document.getElementById('message-error').classList.toggle('hidden', !!msg);
+          if (!msg) valid = false;
+
+          if (!valid) return;
+
+          const subject = encodeURIComponent(`LionSpace Inquiry from ${name}`);
+          const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone || 'N/A'}\n\nMessage:\n${msg}`);
+          toast.textContent = 'Opening your email client with a prepared draft to connect@lionspace.in...';
+          toast.classList.remove('hidden');
+          window.location.href = `mailto:connect@lionspace.in?subject=${subject}&body=${body}`;
+        });
+      });
+    </script><script src="/project-slider.js"></script><script src="/service-modal.js"></script></body></html>

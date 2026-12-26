@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1c36" />
+    <meta
+      name="description"
+      content="LionSpace technology services and assessment operations for organisations."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="LionSpace — Assessment and IT, delivered together"
+    />
+    <meta
+      property="og:description"
+      content="Exam conduction, digital assessment and IT infrastructure services for public, education and business programmes."
+    />
+    <meta
+      property="og:image"
+      content="media/hero/hero-examination-centre.webp"
+    />
+    <link rel="icon" type="image/png" sizes="256x256" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="service-details-modal.css" rel="stylesheet" />
+    <title>LionSpace | Technology and Assessment Services</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "Roboto", "system-ui", "sans-serif"],
+            },
+            colors: {
+              ion: {
+                navy: "#0b1c36",
+                slate: "#0f172a",
+                blue: "#0066cc",
+                blueDark: "#004ea2",
+                cyan: "#00a8e8",
+                surface: "#f4f7fb",
+                border: "#e2e8f0",
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      /* Custom subtle animations and scrollbar hiding for carousels */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      /* TCS iON-style Hero Progress Animation */
+      @keyframes heroProgress {
+        from {
+          width: 0%;
+        }
+        to {
+          width: 100%;
+        }
+      }
+      .hero-progress-active {
+        animation: heroProgress 6s linear forwards;
+      }
+      .hero-progress-paused {
+        animation-play-state: paused;
+      }
+
+      /* Smooth fade for hero slides */
+      .hero-slide {
+        transition:
+          opacity 0.65s ease,
+          visibility 0.65s ease;
+      }
+    </style>
+
+    <link href="/site-pages.css" rel="stylesheet" />
+  </head>
+  <body
+    class="bg-white text-slate-800 antialiased selection:bg-ion-blue selection:text-white"
+  >
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-lg focus:bg-ion-blue focus:px-4 focus:py-2 focus:text-white focus:shadow-lg"
+      >Skip to content</a
+    >
+    <header
+      class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md"
+    >
+      <div
+        class="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8"
+      >
+        <a href="/" class="flex items-center" aria-label="LionSpace home"
+          ><img
+            src="/media/company-logo.png"
+            width="230"
+            height="58"
+            alt="LionSpace Global Tech"
+            class="h-10 w-auto object-contain sm:h-11"
+        /></a>
+        <nav
+          class="hidden items-center gap-1 lg:flex xl:gap-2"
+          aria-label="Main navigation"
+        >
+          <div class="service-menu-group" data-services-menu>
+            <button
+              type="button"
+              class="service-menu-trigger rounded-lg px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100 hover:text-ion-blue"
+              data-services-toggle
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-controls="desktop-services-menu"
+            >
+              Services
+              <span class="service-menu-chevron" aria-hidden="true">⌄</span>
+            </button>
+            <div
+              id="desktop-services-menu"
+              class="service-menu-panel"
+              data-services-panel
+            >
+              <a
+                href="/services/technology/"
+                class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700"
+                >Technology Services</a
+              ><a
+                href="/services/assessment/"
+                class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-ion-blue"
+                aria-current="page"
+                >Assessment Services</a
+              >
+            </div>
+          </div>
+          <a
+            href="/#experience"
+            class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700"
+            >Work</a
+          ><a
+            href="/#clientele"
+            class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700"
+            >Collaboration</a
+          ><a
+            href="/our-story/"
+            class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700"
+            >Our Story</a
+          ><a
+            href="/#contact"
+            class="ml-3 inline-flex items-center gap-2 rounded-full bg-ion-blue px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-ion-blueDark"
+            >Contact us <span aria-hidden="true">↗</span></a
+          >
+        </nav>
+        <button
+          id="menu-toggle"
+          type="button"
+          class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-slate-700 transition hover:bg-slate-100 lg:hidden"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg
+            id="menu-icon-open"
+            class="h-6 w-6"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"
+            /></svg
+          ><svg
+            id="menu-icon-close"
+            class="hidden h-6 w-6"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+      </div>
+      <div
+        id="mobile-nav"
+        class="hidden border-t border-slate-200 bg-white lg:hidden"
+      >
+        <nav
+          class="flex flex-col space-y-1 px-4 py-4"
+          aria-label="Mobile navigation"
+        >
+          <div>
+            <button
+              type="button"
+              class="mobile-link flex w-full items-center justify-between rounded-xl px-4 py-3 text-base font-medium text-slate-700 hover:bg-ion-surface hover:text-ion-blue"
+              data-mobile-services-toggle
+              aria-expanded="false"
+              aria-controls="mobile-services-links"
+            >
+              Services <span aria-hidden="true">⌄</span>
+            </button>
+            <div
+              id="mobile-services-links"
+              class="hidden mobile-services-links"
+            >
+              <a
+                href="/services/technology/"
+                class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700"
+                >Technology Services</a
+              ><a
+                href="/services/assessment/"
+                class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-ion-blue"
+                aria-current="page"
+                >Assessment Services</a
+              >
+            </div>
+          </div>
+          <a
+            href="/#experience"
+            class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700"
+            >Work</a
+          ><a
+            href="/#clientele"
+            class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700"
+            >Collaboration</a
+          ><a
+            href="/our-story/"
+            class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700"
+            >Our Story</a
+          ><a
+            href="/#contact"
+            class="mobile-link flex w-full items-center justify-center gap-2 rounded-full bg-ion-blue px-5 py-3 text-base font-semibold text-white"
+            >Contact us <span aria-hidden="true">↗</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section
+        class="ls-s"
+        aria-roledescription="carousel"
+        aria-label="Assessment services"
+      >
+        <style>
+          .ls-s {
+            position: relative;
+            overflow: hidden;
+            height: clamp(500px, 75vh, 640px);
+            background: #111;
+            color: #fff;
+          }
+          .ls-s .track {
+            display: flex;
+            height: 100%;
+            transition: transform 0.7s ease;
+          }
+          .ls-s .slide {
+            position: relative;
+            flex: 0 0 100%;
+            height: 100%;
+          }
+          .ls-s img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 30%;
+          }
+          .ls-s .box {
+            position: absolute;
+            left: max(16px, calc((100% - 1216px) / 2));
+            right: 16px;
+            bottom: 70px;
+            max-width: 540px;
+            padding: 28px 32px;
+            background: rgba(15, 15, 15, 0.68);
+            border-radius: 8px;
+          }
+          .ls-s .box .title {
+            margin: 0 0 10px;
+            font-size: clamp(26px, 3.4vw, 40px);
+            line-height: 1.2;
+            font-weight: 600;
+            color: #fff;
+          }
+          .ls-s .box p {
+            margin: 0 0 20px;
+            line-height: 1.6;
+          }
+          .ls-s .box a {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 999px;
+            background: #0066cc;
+            color: #fff;
+            font-size: 14px;
+            font-weight: 600;
+          }
+          .ls-s .arrow {
+            position: absolute;
+            top: 40%;
+            width: 46px;
+            height: 46px;
+            border: 0;
+            border-radius: 50%;
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+            font-size: 26px;
+            cursor: pointer;
+          }
+          .ls-s .prev {
+            left: 16px;
+          }
+          .ls-s .next {
+            right: 16px;
+          }
+          .ls-s .dots {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 18px;
+            display: flex;
+            justify-content: center;
+          }
+          .ls-s .dots button {
+            width: 24px;
+            height: 32px;
+            padding: 0;
+            border: 0;
+            background: none;
+            cursor: pointer;
+          }
+          .ls-s .dots button::after {
+            content: "";
+            display: block;
+            width: 10px;
+            height: 10px;
+            margin: auto;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.55);
+            box-shadow: 0 0 4px #000;
+          }
+          .ls-s .dots button[aria-current="true"]::after {
+            background: #fff;
+            transform: scale(1.3);
+          }
+          @media (max-width: 767px) {
+            .ls-s .arrow {
+              display: none;
+            }
+            .ls-s .box {
+              padding: 20px;
+              bottom: 60px;
+            }
+          }
+          @media (prefers-reduced-motion: reduce) {
+            .ls-s .track {
+              transition: none;
+            }
+          }
+        </style>
+
+        <div class="track"></div>
+        <button type="button" class="arrow prev" aria-label="Previous slide">
+          ‹
+        </button>
+        <button type="button" class="arrow next" aria-label="Next slide">
+          ›
+        </button>
+        <div class="dots"></div>
+
+        <script>
+          (() => {
+            const root = document.currentScript.closest(".ls-s");
+            const track = root.querySelector(".track");
+            const dots = root.querySelector(".dots");
+            const data = [
+              [
+                "cbt-test-centre-overview",
+                "AI-supported grading and assessment workflows.",
+                "Masked answer-sheet scanning, AI-assisted evaluation with teacher approval, examiner workflows and performance reporting.",
+              ],
+              [
+                "admit-card-generation",
+                "Admit card generation",
+                "Candidate admit cards and exam centre details.",
+              ],
+              [
+                "biometric-verification",
+                "Biometric verification",
+                "Identity checks for candidates at the exam centre.",
+              ],
+              [
+                "cbt-candidate-lab",
+                "Computer-based testing",
+                "Supervised CBT labs for candidates.",
+              ],
+              [
+                "cbt-secure-interface",
+                "Secure exam interface",
+                "A focused on-screen environment for candidates.",
+              ],
+              [
+                "ibt-process",
+                "Internet-based testing",
+                "Sign in, verify identity, answer and submit online.",
+              ],
+              [
+                "ai-proctoring",
+                "AI proctoring",
+                "Remote monitoring support for online examinations.",
+              ],
+              [
+                "qp-management",
+                "Question paper management",
+                "Careful handling of question papers.",
+              ],
+              [
+                "omr-scanning-evaluation",
+                "OMR scanning and evaluation",
+                "Answer sheets scanned and processed for results.",
+              ],
+              [
+                "osm-normal-software",
+                "On-screen marking",
+                "Examiners evaluate scanned answer sheets digitally.",
+              ],
+              [
+                "osm-ai-based",
+                "AI-assisted marking",
+                "Examiners review and approve AI-supported evaluations.",
+              ],
+            ];
+
+            track.innerHTML = data
+              .map(
+                ([img, title, text], i) => `
+        <div class="slide">
+          <img src="/media/services/${img}.webp" alt="${title}" ${i ? 'loading="lazy"' : ""}>
+          <div class="box">
+            <${i ? "h2" : "h1"} class="title">${title}</${i ? "h2" : "h1"}>
+            <p>${text}</p>
+            <a href="/#contact">Discuss requirements ↗</a>
+          </div>
+        </div>`,
+              )
+              .join("");
+            dots.innerHTML = data
+              .map(
+                (d, i) =>
+                  `<button type="button" aria-label="Slide ${i + 1}"></button>`,
+              )
+              .join("");
+
+            const still = matchMedia(
+              "(prefers-reduced-motion: reduce)",
+            ).matches;
+            let index = 0,
+              timer,
+              hover = false,
+              startX = 0;
+
+            function go(n) {
+              index = (n + data.length) % data.length;
+              track.style.transform = `translateX(-${index * 100}%)`;
+              [...track.children].forEach((s, i) => (s.inert = i !== index));
+              [...dots.children].forEach((d, i) =>
+                d.setAttribute("aria-current", i === index),
+              );
+              play();
+            }
+            function play() {
+              clearInterval(timer);
+              if (!hover && !still)
+                timer = setInterval(() => go(index + 1), 5000);
+            }
+
+            root.querySelector(".prev").onclick = () => go(index - 1);
+            root.querySelector(".next").onclick = () => go(index + 1);
+            [...dots.children].forEach((d, i) => (d.onclick = () => go(i)));
+            root.onpointerenter = (e) => {
+              if (e.pointerType === "mouse") {
+                hover = true;
+                play();
+              }
+            };
+            root.onpointerleave = (e) => {
+              if (e.pointerType === "mouse") {
+                hover = false;
+                play();
+              }
+            };
+            root.addEventListener(
+              "touchstart",
+              (e) => (startX = e.changedTouches[0].clientX),
+              { passive: true },
+            );
+            root.addEventListener(
+              "touchend",
+              (e) => {
+                const diff = startX - e.changedTouches[0].clientX;
+                if (Math.abs(diff) > 50) go(index + (diff > 0 ? 1 : -1));
+              },
+              { passive: true },
+            );
+            go(0);
+          })();
+        </script>
+      </section>
+      <section
+        class="service-page-content mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20"
+      >
+        <div class="mb-10 max-w-3xl">
+          <p class="text-xs font-bold tracking-widest text-ion-blue uppercase">
+            Assessment workflow
+          </p>
+          <h2
+            class="mt-2 text-3xl font-extrabold tracking-tight text-ion-navy sm:text-4xl"
+          >
+            From exam setup to reviewed results.
+          </h2>
+          <p class="mt-4 text-base leading-relaxed text-slate-600">
+            The workflow and capabilities below are summarised from the
+            LionSpace AI Grading brochure.
+          </p>
+        </div>
+        <section class="service-page-group">
+          <div class="service-page-group-heading">
+            <span class="eyebrow">AI-assisted assessment</span
+            ><span aria-hidden="true"></span>
+          </div>
+          <div class="service-page-grid">
+            <article class="service-page-card">
+              <span class="service-page-number">01</span>
+              <h3>AI grading workflow</h3>
+              <p>
+                Answer sheets are masked and scanned, then evaluated by AI.
+                Teachers can adjust and approve evaluations before detailed
+                student reports are produced.
+              </p>
+              <ul>
+                <li>Masked answer-sheet scanning</li>
+                <li>AI evaluation with teacher review and approval</li>
+                <li>Student result analysis</li>
+              </ul>
+            </article>
+            <article class="service-page-card">
+              <span class="service-page-number">02</span>
+              <h3>EduSathi exam setup</h3>
+              <p>
+                Set the subject, class and total marks, then submit the question
+                paper, marking scheme and textbook context.
+              </p>
+              <ul>
+                <li>Create an account and exam</li>
+                <li>Upload question paper, marking scheme and textbook</li>
+                <li>AI drafts a model answer for teacher review</li>
+              </ul>
+            </article>
+            <article class="service-page-card">
+              <span class="service-page-number">03</span>
+              <h3>Examiner review</h3>
+              <p>
+                Examiners can evaluate remotely, review AI-pregraded work and
+                focus on borderline or disputed cases.
+              </p>
+              <ul>
+                <li>Remote evaluation</li>
+                <li>Flexible evaluation window</li>
+                <li>Exam assignment email notifications</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+        <section class="service-page-group">
+          <div class="service-page-group-heading">
+            <span class="eyebrow">Programme management and reporting</span
+            ><span aria-hidden="true"></span>
+          </div>
+          <div class="service-page-grid">
+            <article class="service-page-card">
+              <span class="service-page-number">01</span>
+              <h3>Admin dashboard and roles</h3>
+              <p>
+                A central dashboard supports programme monitoring with
+                role-based access for administrators, observers, examiners and
+                scanners.
+              </p>
+              <ul>
+                <li>Admin and observer access</li>
+                <li>Examiner and scanner roles</li>
+                <li>Custom access permissions</li>
+              </ul>
+            </article>
+            <article class="service-page-card">
+              <span class="service-page-number">02</span>
+              <h3>Analytics and reports</h3>
+              <p>
+                Generate student-wise and batch, stream, academic or course
+                reports, with performance analytics.
+              </p>
+              <ul>
+                <li>Student and programme reporting</li>
+                <li>Batch, stream, course and academic views</li>
+                <li>Data for NAAC and accreditation reporting</li>
+              </ul>
+            </article>
+            <article class="service-page-card">
+              <span class="service-page-number">03</span>
+              <h3>Email reporting triggers</h3>
+              <p>
+                The brochure describes automated email triggers for assigned
+                exams and results, plus daily programme updates to the COE for
+                affiliated institutions.
+              </p>
+              <ul>
+                <li>Exam assignment and result notifications</li>
+                <li>Daily programme updates to COE</li>
+                <li>Examiner evaluation reminders</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+        <div
+          class="service-page-cta mt-14 rounded-3xl bg-ion-surface p-7 sm:p-10"
+        >
+          <div>
+            <p
+              class="text-xs font-bold tracking-widest text-ion-blue uppercase"
+            >
+              Talk through your assessment programme
+            </p>
+            <h2 class="mt-2 text-2xl font-bold text-ion-navy sm:text-3xl">
+              Discuss an assessment workflow with LionSpace.
+            </h2>
+          </div>
+          <a
+            href="/#contact"
+            class="inline-flex items-center gap-3 rounded-full bg-ion-blue px-6 py-3 text-sm font-semibold text-white transition hover:bg-ion-blueDark"
+            >Contact LionSpace ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="bg-ion-navy py-12 text-slate-300">
+      <div
+        class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 sm:flex-row sm:px-6 lg:px-8"
+      >
+        <div class="flex flex-col items-center gap-2 sm:items-start">
+          <a href="/" class="text-lg font-extrabold tracking-tight text-white"
+            >LionSpace <span class="text-ion-cyan">Global Tech</span></a
+          >
+          <p class="text-xs text-slate-400">
+            Assessment and technology services, delivered together.
+          </p>
+        </div>
+        <nav
+          class="flex flex-wrap justify-center gap-5 text-xs font-medium text-slate-300"
+          aria-label="Footer navigation"
+        >
+          <a href="/services/technology/">Technology Services</a
+          ><a href="/services/assessment/">Assessment Services</a
+          ><a href="/#experience">Work</a><a href="/#clientele">Collaboration</a
+          ><a href="/our-story/">Our Story</a><a href="/#contact">Contact</a
+          ><a href="mailto:connect@lionspace.in" class="text-ion-cyan"
+            >connect@lionspace.in</a
+          >
+        </nav>
+        <p class="text-xs text-slate-500">&copy; 2026 LionSpace Global Tech.</p>
+      </div>
+    </footer>
+    <script src="/site-navigation.js"></script>
+  </body>
+</html>

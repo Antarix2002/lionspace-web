@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1c36">
+    <meta name="description" content="LionSpace technology services and assessment operations for organisations.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="LionSpace — Assessment and IT, delivered together">
+    <meta property="og:description" content="Exam conduction, digital assessment and IT infrastructure services for public, education and business programmes.">
+    <meta property="og:image" content="media/hero/hero-examination-centre.webp">
+    <link rel="icon" type="image/png" sizes="256x256" href="/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="service-details-modal.css" rel="stylesheet">
+    <title>LionSpace | Technology and Assessment Services</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'Roboto', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              ion: {
+                navy: '#0b1c36',
+                slate: '#0f172a',
+                blue: '#0066cc',
+                blueDark: '#004ea2',
+                cyan: '#00a8e8',
+                surface: '#f4f7fb',
+                border: '#e2e8f0',
+              }
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      /* Custom subtle animations and scrollbar hiding for carousels */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      /* TCS iON-style Hero Progress Animation */
+      @keyframes heroProgress {
+        from { width: 0%; }
+        to { width: 100%; }
+      }
+      .hero-progress-active {
+        animation: heroProgress 6s linear forwards;
+      }
+      .hero-progress-paused {
+        animation-play-state: paused;
+      }
+
+      /* Smooth fade for hero slides */
+      .hero-slide {
+        transition: opacity 0.65s ease, visibility 0.65s ease;
+      }
+    </style>
+  
+<link href="/site-pages.css" rel="stylesheet">
+</head><body class="bg-white text-slate-800 antialiased selection:bg-ion-blue selection:text-white"><a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-lg focus:bg-ion-blue focus:px-4 focus:py-2 focus:text-white focus:shadow-lg">Skip to content</a><header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md"><div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+<a href="/" class="flex items-center" aria-label="LionSpace home"><img src="/media/company-logo.png" width="230" height="58" alt="LionSpace Global Tech" class="h-10 w-auto object-contain sm:h-11"></a>
+<nav class="hidden items-center gap-1 lg:flex xl:gap-2" aria-label="Main navigation"><div class="service-menu-group" data-services-menu><button type="button" class="service-menu-trigger rounded-lg px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100 hover:text-ion-blue" data-services-toggle aria-haspopup="true" aria-expanded="false" aria-controls="desktop-services-menu">Services <span class="service-menu-chevron" aria-hidden="true">⌄</span></button><div id="desktop-services-menu" class="service-menu-panel" data-services-panel><a href="/services/technology/" class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Technology Services</a><a href="/services/assessment/" class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Assessment Services</a></div></div>
+<a href="/#experience" class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Work</a><a href="/#clientele" class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Collaboration</a><a href="/our-story/" class="rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-slate-100 hover:text-ion-blue text-ion-blue" aria-current="page">Our Story</a><a href="/#contact" class="ml-3 inline-flex items-center gap-2 rounded-full bg-ion-blue px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-ion-blueDark">Contact us <span aria-hidden="true">↗</span></a></nav>
+<button id="menu-toggle" type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-slate-700 transition hover:bg-slate-100 lg:hidden" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><svg id="menu-icon-open" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg><svg id="menu-icon-close" class="hidden h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg></button></div>
+<div id="mobile-nav" class="hidden border-t border-slate-200 bg-white lg:hidden"><nav class="flex flex-col space-y-1 px-4 py-4" aria-label="Mobile navigation"><div><button type="button" class="mobile-link flex w-full items-center justify-between rounded-xl px-4 py-3 text-base font-medium text-slate-700 hover:bg-ion-surface hover:text-ion-blue" data-mobile-services-toggle aria-expanded="false" aria-controls="mobile-services-links">Services <span aria-hidden="true">⌄</span></button><div id="mobile-services-links" class="hidden mobile-services-links"><a href="/services/technology/" class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Technology Services</a><a href="/services/assessment/" class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Assessment Services</a></div></div><a href="/#experience" class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Work</a><a href="/#clientele" class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-slate-700">Collaboration</a><a href="/our-story/" class="mobile-link rounded-xl px-4 py-3 text-base font-medium transition hover:bg-slate-100 hover:text-ion-blue text-ion-blue" aria-current="page">Our Story</a><a href="/#contact" class="mobile-link flex w-full items-center justify-center gap-2 rounded-full bg-ion-blue px-5 py-3 text-base font-semibold text-white">Contact us <span aria-hidden="true">↗</span></a></nav></div></header><main id="main"><section class="service-page-hero  bg-ion-navy text-white"><div class="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:items-end lg:px-8 lg:py-24"><div class="lg:col-span-8"><p class="mb-4 text-xs font-bold tracking-[.18em] text-ion-cyan uppercase">Our Story</p><h1 class="max-w-4xl text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">Grounded in execution. Built to connect.</h1><p class="mt-6 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">Established in 2023 and headquartered in India, LionSpace Global Tech works across corporate, education and government sectors.</p></div><div class="lg:col-span-4 lg:text-right"><a href="/#contact" class="inline-flex items-center gap-3 rounded-full bg-ion-cyan px-6 py-3 text-sm font-bold text-ion-navy transition hover:bg-white">Contact LionSpace <span aria-hidden="true">↗</span></a></div></div></section><section id="story" class="bg-ion-surface py-20 lg:py-28" aria-labelledby="story-title">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-12 lg:grid-cols-12 lg:items-start">
+            <!-- Left Column: Story & Timeline -->
+            <div class="lg:col-span-6">
+              <p class="mb-2 text-xs font-bold tracking-widest text-ion-blue uppercase">01 / Our Story</p>
+              <h2 id="story-title" class="text-3xl font-extrabold tracking-tight text-ion-navy sm:text-4xl">
+                Grounded in execution.<br><span class="text-ion-blue">Built to connect.</span>
+              </h2>
+              <div class="mt-5 space-y-4 text-base leading-relaxed text-slate-600">
+                <p>LionSpace Global Tech works across corporate, education, industrial and government environments. Its profile describes an assessment journey that began close to the work: understanding centres, infrastructure and on-ground operational challenges.</p>
+                <p>The company profile describes its mission as simplifying technology and examination management through effective solutions, quality execution and lasting partnerships.</p>
+              </div>
+
+              <!-- Mission & Vision -->
+              <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                <div class="rounded-2xl border border-slate-200 bg-white p-5">
+                  <strong class="text-xs font-bold tracking-wider text-ion-blue uppercase">Mission</strong>
+                  <p class="mt-1 text-sm text-slate-600">[ADD: approved mission statement]</p>
+                </div>
+                <div class="rounded-2xl border border-slate-200 bg-white p-5">
+                  <strong class="text-xs font-bold tracking-wider text-ion-blue uppercase">Vision</strong>
+                  <p class="mt-1 text-sm text-slate-600">[ADD: approved vision statement]</p>
+                </div>
+              </div>
+
+              <!-- Vertical Timeline -->
+              <div class="mt-10 space-y-6 border-l-2 border-ion-blue/30 pl-6">
+                <div class="relative">
+                  <span class="absolute -left-[31px] top-1 h-4 w-4 rounded-full border-2 border-white bg-ion-blue shadow"></span>
+                  <span class="text-xs font-bold text-ion-blue">2023</span>
+                  <h3 class="text-base font-bold text-ion-navy">Established</h3>
+                  <p class="text-sm text-slate-600">LionSpace Global Tech begins its company journey.</p>
+                </div>
+                <div class="relative">
+                  <span class="absolute -left-[31px] top-1 h-4 w-4 rounded-full border-2 border-white bg-ion-blue shadow"></span>
+                  <span class="text-xs font-bold text-ion-blue">2024</span>
+                  <h3 class="text-base font-bold text-ion-navy">Selected engagements</h3>
+                  <p class="text-sm text-slate-600">The profile lists IT infrastructure and technical-support projects beginning in 2024.</p>
+                </div>
+                <div class="relative">
+                  <span class="absolute -left-[31px] top-1 h-4 w-4 rounded-full border-2 border-white bg-ion-navy shadow"></span>
+                  <span class="text-xs font-bold text-ion-blue">2026</span>
+                  <h3 class="text-base font-bold text-ion-navy">ICT infrastructure initiative</h3>
+                  <p class="text-sm text-slate-600">The profile lists an ICT infrastructure and technology training initiative at Haryana ICT Lab, Sonipat.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Featured Photo & 4 Principles -->
+            <div class="lg:col-span-6">
+              <figure class="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
+                <img
+                  src="media/it/it-network-engineer.webp"
+                  width="1344"
+                  height="768"
+                  alt="Network engineer inspecting equipment in a server room"
+                  class="h-72 w-full object-cover sm:h-80"
+                  loading="lazy"
+                  onerror="this.onerror=null; this.src='https://placehold.co/800x500/0b1c36/ffffff?text=LionSpace+Execution';"
+                >
+                <figcaption class="px-6 py-4 text-sm font-medium text-slate-600">
+                  Execution happens where the systems meet the real world.
+                </figcaption>
+              </figure>
+
+              <div class="mt-6 grid gap-4 sm:grid-cols-2">
+                <article class="rounded-2xl border border-slate-200 bg-white p-5">
+                  <span class="text-xs font-bold text-ion-blue">01</span>
+                  <h3 class="mt-1 text-base font-bold text-ion-navy">One joined-up scope</h3>
+                  <p class="mt-1 text-xs leading-relaxed text-slate-600">Assessment programmes pair digital platforms with the people, infrastructure and operations needed to run them.</p>
+                </article>
+                <article class="rounded-2xl border border-slate-200 bg-white p-5">
+                  <span class="text-xs font-bold text-ion-blue">02</span>
+                  <h3 class="mt-1 text-base font-bold text-ion-navy">A visible process</h3>
+                  <p class="mt-1 text-xs leading-relaxed text-slate-600">Candidate setup, content readiness, centre preparation, exam delivery, integrity checks and results are connected stages.</p>
+                </article>
+                <article class="rounded-2xl border border-slate-200 bg-white p-5">
+                  <span class="text-xs font-bold text-ion-blue">03</span>
+                  <h3 class="mt-1 text-base font-bold text-ion-navy">Security in the workflow</h3>
+                  <p class="mt-1 text-xs leading-relaxed text-slate-600">Biometric verification, AI proctoring and identity masking are among the controls described in the supplied materials.</p>
+                </article>
+                <article class="rounded-2xl border border-slate-200 bg-white p-5">
+                  <span class="text-xs font-bold text-ion-blue">04</span>
+                  <h3 class="mt-1 text-base font-bold text-ion-navy">Quality systems listed</h3>
+                  <p class="mt-1 text-xs leading-relaxed text-slate-600">The company profile lists ISO 9001 Quality Management and ISO 27001 Information Security Management systems.</p>
+                </article>
+              </div>
+              <p class="mt-4 text-xs text-slate-500">Management-system references are presented as stated in the supplied company material; certificate status has not been independently verified.</p>
+            </div>
+          </div>
+        </div>
+      </section></main><footer class="bg-ion-navy py-12 text-slate-300"><div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 sm:flex-row sm:px-6 lg:px-8"><div class="flex flex-col items-center gap-2 sm:items-start"><a href="/" class="text-lg font-extrabold tracking-tight text-white">LionSpace <span class="text-ion-cyan">Global Tech</span></a><p class="text-xs text-slate-400">Assessment and technology services, delivered together.</p></div><nav class="flex flex-wrap justify-center gap-5 text-xs font-medium text-slate-300" aria-label="Footer navigation"><a href="/services/technology/">Technology Services</a><a href="/services/assessment/">Assessment Services</a><a href="/#experience">Work</a><a href="/#clientele">Collaboration</a><a href="/our-story/">Our Story</a><a href="/#contact">Contact</a><a href="mailto:connect@lionspace.in" class="text-ion-cyan">connect@lionspace.in</a></nav><p class="text-xs text-slate-500">&copy; 2026 LionSpace Global Tech.</p></div></footer><script src="/site-navigation.js"></script></body></html>
